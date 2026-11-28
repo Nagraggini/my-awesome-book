@@ -5,6 +5,8 @@
 https://vaslevi.hu/kisokos
 https://www.justetf.com/en/search.html?search=ETFS
 
+![4-oszlopos-rendszer](assets/Finance/4-oszlopos-rendszer.png)
+
 # Revolut
 
 Jobb felül piaci áras megbízás -> Limitáras eladási megbízás. pl.: 1 Ft = €  0.002529
@@ -21,6 +23,8 @@ Mivel nem magyar bank, ezért a TBSZ számlát neked kell bejelentened a NAV-ná
 # Lightyear TBSZ
 
 5 év után adómentes és nincsen számlavezetési díj, havidíj stb. 
+
+![TBSZ](assets/Finance/TBSZ.png)
 
 # Tőzsde kezdőknek
 
@@ -94,6 +98,34 @@ Kereskedési megbízások: Különböző típusú megbízások, amelyeket a tőz
 
 Ezek csak néhány alapvető fogalom a tőzsdével kapcsolatban. A részletesebb megértéshez és a sikeres kereskedéshez ajánlott alaposabban megismerni ezeket a fogalmakat és azok működését a tőzsdén
 
+Spread magyarázata:
+![Spread](assets/Finance/Spread.png)
+
+## Gyertyadiagramok értelmezése: test, kanóc és gyertyaszínek
+
+![Anthropic pbc (ANT) stock](assets/Finance/Anthropic-pbc-(ANT)-stock.png)
+
+1. A test (vastag rész) és az elmozdulás ereje
+A test (real body) a nyitóár (open) és a záróár (close) közötti távolságot ábrázolja. Megmutatja, mekkora nettó irányított elmozdulás maradt meg az időszak végére.
+
+- Hosszú test: Erős irányított mozgást jelez. A vevők (zöld gyertyánál) vagy az eladók (piros gyertyánál) az időszak nagy részében tartani tudták az irányt.
+- Rövid test: Bizonytalanságot vagy kiegyenlített erőt mutat. A nyitó- és a záróár közel esik egymáshoz, hiába volt esetleg mozgás napközben.
+- Szinte test nélküli gyertya (doji-jellegű forma): A nyitó- és záróár szinte azonos. A piac az időszak végére visszatért a kiindulási ponthoz.
+
+2. A kanócok (vékony vonalak) és a napközbeni visszautasítás
+A kanócok (wick vagy shadow) a test szélétől nyúlnak ki a periódus legmagasabb (high) és legalacsonyabb (low) pontjáig. Megmutatják, meddig jutott el az árfolyam az adott időszakon belül, mielőtt visszafordult.
+
+- Felső kanóc: A test teteje és a periódus legmagasabb ára közötti szakasz. Ha hosszú a felső kanóc, az árfolyam felment magasabb szintre, de a zárásig visszanyomták. Ez gyakran eladói nyomásra vagy ellenállási zónára utal.
+- Alsó kanóc: A test alja és a periódus legalacsonyabb ára közötti szakasz. Ha hosszú az alsó kanóc, az árfolyam lesüllyedt, de a zárásig visszapattant felfelé. Ez vevői érdeklődésre vagy támaszszintre utalhat.
+- Kanóc hiánya (marubozu-jellegű gyertya): Ha az egyik oldalon nincs kanóc, ott a nyitó- vagy záróár egyben a periódus szélsőértéke is volt (például zöld gyertyánál a záróár egyben a legmagasabb ár is).
+
+3. Színek (zöld és piros) és gyakori félreértések
+A gyertya színe az adott gyertya saját nyitó- és záróárának viszonyát mutatja.
+
+- Zöld (emelkedő / bikás gyertya): A záróár magasabb, mint a nyitóár (záró > nyitó). A test alja a nyitóár, a teteje a záróár.
+- Piros (eső / medvés gyertya): A záróár alacsonyabb, mint a nyitóár (záró < nyitó). A test teteje a nyitóár, az alja a záróár.
+- Gyakori félreértés (előző gyertyához viszonyítás): Egy gyertya lehet zöld úgy is, hogy az egész árfolyam az előző nap záróárához képest még alacsonyabban fejezi be a napot (például tegnap 120-on zárt, ma 90-en nyitott és 100-on zárt). A szín kizárólag a saját nyitóárhoz képesti elmozdulást jelzi.
+- Időkeret-függőség: Egy napi gyertya egyetlen nap négy árpontját sűríti össze. Ugyanez az árfolyam-mozgás egy órás nézetben 8 különálló gyertyaként jelenik meg, amelyek megmutatják a napon belüli pontos útvonalat (hogy előbb lement-e, vagy előbb ugrott fel).
 
 ## Mobil applikációk tőzsdés kereskedéshez
 
