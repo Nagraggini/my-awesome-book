@@ -179,6 +179,32 @@
 <p><a href="https://github.com/Nagraggini/springboot-render">Legegyszerűbb Spring Boot weboldal készítése.</a></p>
 <p><a href="https://github.com/Nagraggini/animal-shelter">Animal Shelter projekt dokumentáció.</a></p>
 <p><a href="https://github.com/Nagraggini/student-registry-app">Student Registry projekt dokumentáció.</a></p>
+<p><strong>Bonyolultabb projektjeim</strong></p>
+<p>https://github.com/Nagraggini/first-spring-boot-food-delivery-app-with-crud/tree/main</p>
+<p>https://github.com/Nagraggini/userLoginAndRegistration/tree/master</p>
+<p>https://github.com/Nagraggini/budget-tracker</p>
+<p><a href="https://www.youtube.com/watch?v=-tjlDhjCrMo&amp;list=PLe4o91HFEtAL0eV8S0iTdXwbFcjK1-8QA&amp;index=3">Spring Boot Project Structure for Real-World Applications (Best Practices)</a></p>
+<p>SpringBoot alapok:</p>
+<ol>
+<li>Controller</li>
+<li>Services</li>
+<li>Repository</li>
+<li>Entity</li>
+</ol>
+<p>Egy igazi backned rendszerben, nem csak egy funkció van, hanem rengeteg. Pl.: users, orders, payment, subscription, admin stb.</p>
+<p>A tutorial projekt bemutatja a funkciókat több csomagban szétszórva. Az üzleti appokban, nem controller, services, repository-k szerint vannak csoportosítva a csomagok, hanem funkciók szerint (order, product, subscription, user).</p>
+<p>A user-en belül lehet API, vagy controller, application, domain, business logic.</p>
+<p>Például:</p>
+<p><img src="assets/SpringBoot/structure.png" alt="alt text" /></p>
+<p>Így könnyebb megérteni és skálázni.</p>
+<p>A programozásban a scale (skálázás / skálázhatóság) azt a képességet jelenti, hogy egy rendszer vagy szoftver a növekvő terheléshez (több felhasználó, adat vagy kérés) alkalmazkodni tud anélkül, hogy lelassulna vagy összeomlana</p>
+<h1 id="annotációk"><a class="header" href="#annotációk">Annotációk</a></h1>
+<ul>
+<li>@Component (Ez az összes többi annotáció őse (általános sztereotípia). Azt jelzi a Springnek, hogy az adott osztályt Spring Bean-ként kell kezelnie (példányosítania és az ApplicationContext-ben tárolnia), így később bárhova beinjectálható (@Autowired). Nem csak rendelésekre vagy felhasználókra vonatkozik, hanem bármilyen általános segédosztályra, ami nem illik bele a másik három kategóriába.)</li>
+<li>@Service (Az osztályokt jelöljük meg vele, amik az üzleti logikát tartalmazzák.)</li>
+<li>@Repository (Azok az osztályok, amik interaktálnak az adatbázissal.)</li>
+<li>@Controller [Összeköti a HTTP végpontokat (URL-eket) a háttérben futó Java metódusokkal, és eldönti, melyik weboldal (pl. Thymeleaf sablon) jelenjen meg a felhasználónak.]</li>
+</ul>
 
                     </main>
 
