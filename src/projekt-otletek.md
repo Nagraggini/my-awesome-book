@@ -28,6 +28,8 @@ A videó végén a készítő megjegyzi, hogy ha már rendelkezel az alapokkal �
 Gyakorlás (Kezdőtől haladó szintig):
 Exercism.org
 
+SpringBoot projekt ötletek: https://roadmap.sh/spring-boot/projects?fl=0
+
 Java-központú webfejlesztés:
 https://start.vaadin.com/
 https://www.skillversum.com/note/view/e2b3bd715f5d6eefcb2f3d91e6362ec0b238d71cac3fc57c5d3c9bff7b9fb89c

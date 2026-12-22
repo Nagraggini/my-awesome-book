@@ -2,6 +2,8 @@
 
 Ezekben a projektekben a Spring Boot alapjait mutatom be gyakorlati példákon keresztül. A részletes magyarázatok és lépések a dokumentációkban találhatók, melyeket itt tekinthetsz meg:
 
+[Legrészletesebb leírásom a SpringBoot alapjairól.](https://github.com/Nagraggini/springboot-fundamentals)
+
 [Spring Boot jegyzetem.](https://github.com/Nagraggini/springboot-for-beginners)
 
 [Legegyszerűbb Spring Boot weboldal készítése.](https://github.com/Nagraggini/springboot-render)
@@ -12,9 +14,9 @@ Ezekben a projektekben a Spring Boot alapjait mutatom be gyakorlati példákon k
 
 **Bonyolultabb projektjeim**
 
-https://github.com/Nagraggini/first-spring-boot-food-delivery-app-with-crud/tree/main
+https://github.com/Nagraggini/first-spring-boot-food-delivery-app-with-crud
 
-https://github.com/Nagraggini/userLoginAndRegistration/tree/master
+https://github.com/Nagraggini/userLoginAndRegistration
 
 https://github.com/Nagraggini/budget-tracker
 

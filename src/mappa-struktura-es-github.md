@@ -88,3 +88,10 @@ mintha a commit egy utasítás lenne a Git-nek: "Ha ezt a commitot alkalmazod, a
 Kis kezdőbetű: A kettőspont utáni leírást kisbetűvel kezdjük, és a végére nem teszünk pontot.
 
 Fokozatosság: Ne egyszerre küldd be a CI-t, a refaktorálást és a javításokat! Érdemesebb 3-4 kisebb commitot csinálni egymás után, mert ha valami elromlik, sokkal könnyebb lesz visszagörgetni a kódot.
+
+# Diagram készítése
+
+Nyisd meg az adott projektedet és a hub szó helyett írd be, hogy diagram:
+https://github.com/nagraggini/budget-tracker
+Így:
+https://gitdiagram.com/nagraggini/budget-tracker
